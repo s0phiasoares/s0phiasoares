@@ -122,19 +122,7 @@ Projeto desenvolvido como parte de um trabalho escolar apresentado no evento CIA
 </a>
 
 
----
 
-### 📚 Biblioteca CRUD
-
-**Sistema de gerenciamento de biblioteca**
-
-Aplicação desenvolvida para praticar operações CRUD, consultas SQL e gerenciamento de banco de dados utilizando Python.
-
-**Tecnologias:**
-
-`Python` `SQLite` `SQL`
-
----
 
 ## Áreas de Desenvolvimento
 
