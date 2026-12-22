@@ -37,7 +37,7 @@ Meu objetivo é continuar aprimorando minhas habilidades técnicas e construir p
 ### Programação e Desenvolvimento
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,flask,git,github,vscode,linux,&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,flask,git,github,vscode,linux,&perline=10" />
 </p>
 
 ### Bancos de Dados
